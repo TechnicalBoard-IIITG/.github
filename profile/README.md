@@ -8,11 +8,17 @@ Websites, apps, random experiments, robotics projects, ML models, questionable l
 
 Basically, if it involves code, hardware, or someone saying **"bhai ek project idea hai"**, it probably belongs here.
 
-## The Clubs
+## Programming Club
 
-The Technical Board currently consists of three clubs.
+**Programming, Development & Everything In Between**
 
-### Mavericks
+For people who see a problem and immediately open VS Code.
+
+The Programming Club covers DSA, competitive programming, software development, open source, web development, and basically anything involving computers and a questionable amount of caffeine.
+
+If you have ever said **"it works on my machine"**, you are already qualified.
+
+## Mavericks
 
 **AI / ML Club**
 
@@ -24,17 +30,8 @@ Mavericks focuses on Artificial Intelligence, Machine Learning, Data Science, an
 
 Expect models, experiments, projects, workshops, and the occasional neural network that definitely did not overfit.
 
-### Programming Club
 
-**Programming, Development & Everything In Between**
-
-For people who see a problem and immediately open VS Code.
-
-The Programming Club covers DSA, competitive programming, software development, open source, web development, and basically anything involving computers and a questionable amount of caffeine.
-
-If you have ever said **"it works on my machine"**, you are already qualified.
-
-### Technocrats
+## Technocrats
 
 **Robotics Club**
 
